@@ -8,6 +8,6 @@
     "renovate": "44.264.1"
   },
   "overrides": {
-    "simple-git": "4.0.2"
+    "simple-git": "4.1.0"
   }
 }
