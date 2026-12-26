@@ -5,7 +5,7 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "lodash.mergewith": "4.6.2",
-    "renovate": "45.39.3"
+    "renovate": "45.49.6"
   },
   "overrides": {
     "simple-git": "4.3.0"
